@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./css/account.css">
+</head>
+
+<body>
+  <script src="./script/account.js"></script>
+  <div class="g">
+    <div class="page0">
+      <div class="p">
+        <div class="headicon">
+          <div class="brand">
+            <h1>elite</h1>
+          </div>
+          <div id="brandname">
+            <!-- <ion-icon name="laptop"></ion-icon><hr>
+                    <ion-icon name="phone-portrait"></ion-icon> -->
+          </div>
+        </div>
+        <div class="headdiscripation">
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elite <li>Read More
+              <hr>
+            </li>
+          </p>
+        </div>
+      </div>
+      <div class="page">
+        <div id="navbar">
+          <div class="name">
+            <h2>Goal DeTeers Ltd.</h2>
+          </div>
+          <div id="navcontent">
+            <ul>
+              <li><a href="./index.html">Shop All</a></li>
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="./faq.html">FAQ</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+            <div id="navcontenticon">
+              <!-- <ion-icon name="person"></ion-icon> -->
+              <span>account</span>
+              <ion-icon name="cart"></ion-icon>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-container">
+      <h2>Join Our Football Community</h2>
+      <form id="footballForm" onsubmit="return validateForm()">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name">
+          <small class="error" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email">
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="text" id="phone" placeholder="Enter your phone number">
+          <small class="error" id="phoneError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="player">Favorite Football Player</label>
+          <input type="text" id="player" placeholder="e.g. Lionel Messi">
+          <small class="error" id="playerError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Why You Love Football?</label>
+          <textarea id="message" rows="4" placeholder="Share your thoughts..."></textarea>
+          <small class="error" id="messageError"></small>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+
+</body>
+
+</html>
